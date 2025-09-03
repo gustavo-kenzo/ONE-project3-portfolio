@@ -34,4 +34,4 @@ Durante o desenvolvimento deste projeto, pratiquei:
 ## 🌐 Como acessar  
 
 Você pode acessar o site publicado no GitHub Pages:  
-👉 [Acesse aqui](https://seuusuario.github.io/nome-do-repo)  
+👉 [Acesse aqui](https://project-portfolio-eight-kohl.vercel.app/)  
